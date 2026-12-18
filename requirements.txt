@@ -1,0 +1,4 @@
+# Runtime
+PyMySQL>=1.1.0,<2.0
+# Tkinter ships with Python (on Linux install the OS package: sudo apt install python3-tk).
+# Passwords use PBKDF2-HMAC-SHA256 from the Python standard library - no bcrypt needed.
